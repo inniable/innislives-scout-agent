@@ -12,6 +12,11 @@
       "url": "https://openai.com/news/rss.xml"
     },
     {
+      "name": "AI/TLDR (최신 AI 릴리즈)",
+      "category": "AI & 트렌드",
+      "url": "https://ai-tldr.dev/feed.xml"
+    },
+    {
       "name": "Astro Blog",
       "category": "웹/앱 개발",
       "url": "https://astro.build/rss.xml"
